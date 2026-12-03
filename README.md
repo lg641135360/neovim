@@ -13,6 +13,7 @@
 - 目录范围搜索：`<leader>fD` 搜当前文件所在目录，`<leader>fd` 先指定目录再搜索。
 - 当前词 / 选区直搜：`<leader>sw`
 - 保存与关闭：`<C-s>` / `<leader>w` 保存，`:q` / `<leader>q` 关闭当前文件 buffer，`<leader>c` 强制关闭当前 buffer。
+- 持久撤销：保存文件后重新打开仍可用 `u` 撤销、`Ctrl+r` 重做。历史由 Neovim 写入 `undodir`，可用 `:set undodir?` 查看位置。
 - 当前文件格式化：`<leader>fm`
 - 诊断交互：`<leader>df` 看当前行诊断，`<leader>dj` / `<leader>dk` 跳到下一个 / 上一个诊断并弹出浮窗。
 - 位置历史：`<A-Left>` / `<A-Right>` 像 VSCode 一样在 jumplist 中后退 / 前进。

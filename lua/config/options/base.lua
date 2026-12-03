@@ -8,6 +8,7 @@ function M.setup()
   vim.opt.tabstop = 2
   vim.opt.smartindent = true
   vim.opt.termguicolors = true
+  vim.opt.undofile = true
   vim.opt.swapfile = false
   vim.opt.mouse = "a"
 
